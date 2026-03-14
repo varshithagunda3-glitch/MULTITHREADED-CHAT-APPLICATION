@@ -43,3 +43,7 @@ Technologies and Tools Used
 *Visual Studio Code (VS Code) for development and execution
 
 *OUTPUT* :
+
+<img width="1123" height="452" alt="Image" src="https://github.com/user-attachments/assets/1387cc7d-de92-4f72-99ee-0b729e8033e7" />
+
+<img width="1095" height="547" alt="Image" src="https://github.com/user-attachments/assets/d812a599-4108-4a63-8a2a-f1e7208228d6" />
